@@ -24,7 +24,7 @@ A: Officially, GPL license. Unofficially, what profit? We've wasted more time on
 
 ### Q: Why should your github repo be the place the community works on this rather than X?
 
-A: Okay, this question makes a lot more sense for the raspberry pi version. Mostly because LibreSmart feels that the community would be brest served if both projects were hosted in the same github account. If you are working on a similar project, or know of someone who is, we are pretty freely giving out collaboration permissions. You could host your project here, and this could serve as the AlphaSmart DIY nexus. Or not, whatever you like.
+A: Okay, this question makes a lot more sense for the raspberry pi version. Mostly because LibreSmart feels that the community would be best served if both projects were hosted in the same github account. If you are working on a similar project, or know of someone who is, we are pretty freely giving out collaboration permissions. You could host your project here, and this could serve as the AlphaSmart DIY nexus. Or not, whatever you like.
 
 ### Q: I hate you.
 
