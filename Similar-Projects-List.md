@@ -18,3 +18,5 @@
 * pico-ducky
     * https://github.com/dbisu/pico-ducky
     * playback - https://docs.hak5.org/hak5-usb-rubber-ducky/button/wait_for_button_press
+* DIY USB Rubber Ducky
+    * https://hackaday.io/project/17598-diy-usb-rubber-ducky
