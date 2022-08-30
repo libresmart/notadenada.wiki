@@ -15,3 +15,6 @@
 * Pi-Keylogger
     * https://github.com/apacelus/Pi-Keylogger
     * Relevant Code - https://github.com/apacelus/Pi-Keylogger/blob/main/pi-keylogger.py
+* pico-ducky
+    * https://github.com/dbisu/pico-ducky
+    * playback - https://docs.hak5.org/hak5-usb-rubber-ducky/button/wait_for_button_press
