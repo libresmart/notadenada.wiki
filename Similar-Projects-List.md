@@ -12,3 +12,6 @@
     * https://hackaday.io/project/87614-immersive-vr-on-rpi-to-control-a-hero-with-sensors/log/145228-bluetooth-usbhid
 * Sleepy Pi 2 – USB-C
     * https://spellfoundry.com/product/sleepy-pi-2-usb-c/
+* Pi-Keylogger
+    * https://github.com/apacelus/Pi-Keylogger
+    * Relevant Code - https://github.com/apacelus/Pi-Keylogger/blob/main/pi-keylogger.py
